@@ -9,8 +9,7 @@ This Wiki is an archive of the ComfyWear project documentation.
 - [[Background|Background]]
 - [[Primary and Secondary Data|Primary and Secondary Data]]
 - [[Data Integration and API Sharing|Data Integration and API Sharing]]
-- [[Models|Models]]
-- [[Analytic Techniques|Analytic Techniques]]
+- [[Models and Analytic Techniques|Models and Analytic Techniques]]
 - [[Description|Description]]
 - [Proposal Presentation](https://example.com/comfywear-proposal-presentation)
 - [Final Presentation Slide](https://example.com/comfywear-final-presentation)
