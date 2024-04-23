@@ -1,0 +1,1 @@
+![Domain Model](https://github.com/ComfyWear/ComfyWearBackEnd/blob/main/assets/DomainModel.jpeg)
