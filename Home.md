@@ -14,9 +14,7 @@ This Wiki is an archive of the ComfyWear project documentation.
 - [Presentation Slide](https://example.com/comfywear-final-presentation)
 
 ## Structural documents
-
-- [[Branch Convention]]
-- [[Coding Guide]]
+- [[Class Diagram]]
 - [[Domain Model]]
 - [[Sequence Diagram]]
 
