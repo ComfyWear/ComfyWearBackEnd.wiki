@@ -17,6 +17,8 @@ This Wiki is an archive of the ComfyWear project documentation.
 - [[Class Diagram]]
 - [[Domain Model]]
 - [[Sequence Diagram]]
+- [[Use Case Diagram]]
+
 
 ## API Endpoints
 
