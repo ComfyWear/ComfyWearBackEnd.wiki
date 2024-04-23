@@ -7,8 +7,7 @@ This Wiki is an archive of the ComfyWear project documentation.
 ## Proposal and Related Documents
 
 - [[Background|Background]]
-- [[Primary Data|Primary Data]]
-- [[Secondary Data|Secondary Data]]
+- [[Primary and Secondary Data|Primary and Secondary Data]]
 - [[Data Integration and API Sharing|Data Integration and API Sharing]]
 - [[Models|Models]]
 - [[Analytic Techniques|Analytic Techniques]]
