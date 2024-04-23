@@ -22,4 +22,4 @@ This Wiki is an archive of the ComfyWear project documentation.
 
 ## API Endpoints
 
-- [ComfyWear API Endpoints (Postman)](https://example.com/comfywear-api-endpoints)
+- [ComfyWear API Endpoints (Postman)](https://documenter.getpostman.com/view/21095095/2sA3Bj7Dax)
