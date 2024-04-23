@@ -1,4 +1,4 @@
-# Description
+# Flow of Application
 The flow of the ComfyWear application is as follows:
 
 1. Training: The project starts by training the fashion detection model (Yolov9) using the DeepFashion2 dataset to recognize different clothing styles.
