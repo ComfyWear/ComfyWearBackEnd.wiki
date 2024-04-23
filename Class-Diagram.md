@@ -1,0 +1,1 @@
+![Class diagram](https://github.com/ComfyWear/ComfyWearBackEnd/blob/main/assets/ClassDiagram.jpeg)
