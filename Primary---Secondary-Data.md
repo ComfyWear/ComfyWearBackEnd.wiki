@@ -10,4 +10,4 @@ ComfyWear relies on the following primary data sources:
 # Secondary Data
 ComfyWear utilizes the following secondary data source:
 
-- [DeepFashion2 Dataset]("https://github.com/switchablenorms/DeepFashion2"): A comprehensive fashion dataset containing 491K diverse images of 13 popular clothing categories from both commercial shopping stores and consumers. This dataset is used to train the Yolov9 model for the clothes detection tasks.
+- [DeepFashion2 Dataset](https://github.com/switchablenorms/DeepFashion2): A comprehensive fashion dataset containing 491K diverse images of 13 popular clothing categories from both commercial shopping stores and consumers. This dataset is used to train the Yolov9 model for the clothes detection tasks.
