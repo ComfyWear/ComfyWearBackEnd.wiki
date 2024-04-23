@@ -4,23 +4,23 @@ This Wiki is an archive of the ComfyWear project documentation.
 ComfyWear Documentations
 Proposal and Related Documents
 
-[[Background|Background]]
-[[Primary Data|Primary Data]]
-[[Secondary Data|Secondary Data]]
-[[Data Integration and API Sharing|Data Integration and API Sharing]]
-[[Models|Models]]
-[[Analytic Techniques|Analytic Techniques]]
-[[Description|Description]]
-[Proposal Presentation](https://example.com/comfywear-proposal-presentation)
-[Final Presentation Slide](https://example.com/comfywear-final-presentation)
+- [[Background|Background]]
+- [[Primary Data|Primary Data]]
+- [[Secondary Data|Secondary Data]]
+- [[Data Integration and API Sharing|Data Integration and API Sharing]]
+- [[Models|Models]]
+- [[Analytic Techniques|Analytic Techniques]]
+- [[Description|Description]]
+- [Proposal Presentation](https://example.com/comfywear-proposal-presentation)
+- [Final Presentation Slide](https://example.com/comfywear-final-presentation)
 
 Structural documents
 
-[[Branch Convention]]
-[[Coding Guide]]
-[[Domain Model]]
-[[Sequence Diagram]]
+- [[Branch Convention]]
+- [[Coding Guide]]
+- [[Domain Model]]
+- [[Sequence Diagram]]
 
 API Endpoints
 
-[ComfyWear API Endpoints (Postman)](https://example.com/comfywear-api-endpoints)
+- [ComfyWear API Endpoints (Postman)](https://example.com/comfywear-api-endpoints)
